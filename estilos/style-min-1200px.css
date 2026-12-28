@@ -1,0 +1,104 @@
+@charset "UTF-8";
+
+body {
+    display: grid;
+    grid-template-columns: 250px 1fr 35px;
+    grid-template-rows: 26px 27px 1fr 15px 18px;
+}
+
+nav {
+    grid-area: 2 / 1 / -2 / 2;
+    border-radius: 0px 7px 7px 0px;
+    border: 1px solid var(--cor3);
+    border-left: 0px;
+}
+
+main {
+    grid-area: 3 / 2 / -3 / -2;
+    border-radius: 0px 4px 4px 0px;
+}
+
+footer {
+    grid-area: -2 / -1 / -1 / -4;
+}
+
+/*---------- FINAL GRID LAYOUT ---------*/
+
+nav a#menuham {
+    display: none;
+}
+
+nav ul#menunav {
+    display: block;
+}
+
+nav li.conteudos {
+    font-size: 1.3em;
+    padding-left: 10px;
+    padding-bottom: 35px;
+}
+
+div#conteudo {
+    width: 75vw;
+}
+
+/*---------- HOME ----------*/
+div#home {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 60px 1fr 1fr 60px;
+    grid-template-rows: 1fr 1fr;
+}
+
+div#home div#fundotituloperfil {
+    grid-area: 1 / 1 / -2 / -1;
+    height: 130px;
+    margin-top: 90px;
+}
+
+div#fundotituloperfil img#perfil {
+    height: 180px;
+    width: 180px;
+    margin-left: 12%;
+}
+
+div#fundotituloperfil h1 {
+    font-size: 4em;
+    text-shadow: 0px 0px 7px white;
+}
+
+div#fundotituloperfil h2 {
+    display: none;
+    font-size: 2em;
+    text-shadow: 0px 0px 7px white;
+    
+}
+
+div#home p {
+    grid-area: 2 / 2 / 3 / 3 ;
+}
+
+div#home iframe {
+    grid-area: 2 / 3 / 4 / 3;
+    height: 315px;
+    margin: auto;
+}
+
+/*---------- WORKS ----------*/
+div#works {
+    display: none;
+}
+
+/*---------- CERTIFICATIONS ----------*/
+div#certifications {
+    display: none;
+}
+
+/*---------- CONTACT ----------*/
+div#contact {
+    display: none;
+}
+
+footer {
+    margin: 0px;
+}
