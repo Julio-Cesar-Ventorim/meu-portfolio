@@ -10,24 +10,26 @@
     <link rel="stylesheet" href="estilos/style.css" media="all">
     <link rel="stylesheet" href="estilos/style-min-800px.css" media="screen and (min-width: 800px) and (max-width: 1200px)">
     <link rel="stylesheet" href="estilos/style-min-1200px.css" media="screen and (min-width: 1200px)">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
 </head>
 <body onresize="mudouTamanho()">
     <!---   MENU DE NAVEGAÇÃO   --->
     <nav>
         <a href="#" class="menu" id="menuham" onclick="clickMenu()"><i class="fa-solid fa-bars"></i></a>
         <ul id="menunav">
-            <li class="conteudos"><a href="#" class="menu" id="homebut" onclick="clickBut()"><p>Home</p> <i class="fa-solid fa-house" id="iconhome"></i></a></li>
-            <li class="conteudos"><a href="#" class="menu" id="worksbut" onclick="clickBut()"><p>Works</p> <i class="fa-solid fa-briefcase" id="iconworks"></i></a></li>
-            <li class="conteudos"><a href="#" class="menu" id="certificationsbut" onclick="clickBut()"><p>Certifications</p> <i class="fa-solid fa-graduation-cap" id="iconcert"></i></a></li>
-            <li class="conteudos"><a href="#" class="menu" id="contactbut" onclick="clickBut()"><p>Contact</p> <i class="fa-solid fa-phone" id="iconcontact"></i></a></li>
+            <li class="conteudos" onclick="abrir('home')"><a href="#" class="menu" id="homebut" onclick="clickBut(), animar()"><p>Home</p> <i class="fa-solid fa-house" id="iconhome"></i></a></li>
+            <li class="conteudos" onclick="abrir('works')"><a href="#" class="menu" id="worksbut" onclick="clickBut()"><p>Works</p> <i class="fa-solid fa-briefcase" id="iconworks"></i></a></li>
+            <li class="conteudos" onclick="abrir('certifications')"><a href="#" class="menu" id="certificationsbut" onclick="clickBut()"><p>Certifications</p> <i class="fa-solid fa-graduation-cap" id="iconcert"></i></a></li>
+            <li class="conteudos" onclick="abrir('contact')"><a href="#" class="menu" id="contactbut" onclick="clickBut()"><p>Contact</p> <i class="fa-solid fa-phone" id="iconcontact"></i></a></li>
         </ul>
     </nav>
-    <main>
+    <main id="main" class="animate__animated">
         <div id="conteudo">
             <!---------------   HOME   ---------------->
             <div id="home">
                     <div id="fundotituloperfil">
-                        <img id="perfil" src="imagens/imagens-teste-Rikka.jpg" alt="imagem teste">
+                        <img id="perfil" src="imagens/eu-so-a-cara.jpg" alt="imagem teste">
                         <h1>Júlio César</h1>
                         <h2>Vettorazzi Ventorim</h2>
                     </div>

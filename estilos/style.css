@@ -30,7 +30,7 @@ p {
 
 nav {
     background-color: var(--cor2);
-    padding: 20px;
+    padding: 10px;
 }
 
 nav ul {
@@ -96,7 +96,7 @@ div#conteudo {
 }
 
 div.fundotitulo {
-
+    background-color: var(--cor3);
 }
 
 /*---------- HOME ----------*/
