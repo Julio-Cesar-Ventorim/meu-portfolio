@@ -7,7 +7,7 @@
 
 :root {
     --cor0: whitesmoke;
-    --cor1: rgb(120, 120, 128);
+    --cor1: rgb(88, 88, 99);
     --cor2: rgb(41, 41, 41);
     --cor3: rgb(15, 15, 24);
     --cor4: rgb(10, 10, 10);
@@ -28,9 +28,18 @@ p {
     text-align: justify;
 }
 
+h1 {
+    margin: auto;
+    margin-left: 10%;
+    font-size: 2em;
+    color: var(--cortext0);
+}
+
 nav {
     background-color: var(--cor2);
     padding: 10px;
+    position: relative;
+    z-index: 22;
 }
 
 nav ul {
@@ -50,6 +59,11 @@ nav li.conteudos::before {
     content: ">";
     color: var(--cortext0);
     padding-right: 20px;
+    transition: transform 0.3s ease;
+}
+
+nav li.conteudos.aberto::before {
+    transform: rotate(90deg);
 }
 
 nav a.menu {
@@ -96,7 +110,12 @@ div#conteudo {
 }
 
 div.fundotitulo {
+    display: flex;
+    height: 105px;
+    width: 100%;
     background-color: var(--cor3);
+    margin-top: 60px;
+
 }
 
 /*---------- HOME ----------*/
@@ -153,16 +172,19 @@ div#home p {
 /*---------- WORKS ----------*/
 div#works {
     display: none;
+    flex-direction: column;
 }
 
 /*---------- CERTIFICATIONS ----------*/
 div#certifications {
     display: none;
+    flex-direction: column;
 }
 
 /*---------- CONTACT ----------*/
 div#contact {
     display: none;
+    flex-direction: column;
 }
 
 footer {

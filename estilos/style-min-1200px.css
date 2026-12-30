@@ -44,6 +44,10 @@ div#conteudo {
     width: 75vw;
 }
 
+div.fundotitulo {
+    
+}
+
 /*---------- HOME ----------*/
 div#home {
     display: grid;
@@ -88,12 +92,12 @@ div#home iframe {
 
 /*---------- WORKS ----------*/
 div#works {
-    transform: translateX(-110%);
+    display: none;
 }
 
 /*---------- CERTIFICATIONS ----------*/
 div#certifications {
-    transform: translateX(-110%);
+    display: none;
 }
 
 /*---------- CONTACT ----------*/
