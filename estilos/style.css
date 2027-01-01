@@ -59,7 +59,12 @@ nav li.conteudos::before {
     content: ">";
     color: var(--cortext0);
     padding-right: 20px;
+    display: inline-block;
     transition: transform 0.3s ease;
+}
+
+nav li.conteudosseta::before {
+    transform: translateY(11px) rotate(90deg);
 }
 
 nav li.conteudos.aberto::before {
