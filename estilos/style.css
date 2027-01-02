@@ -65,10 +65,7 @@ nav li.conteudos::before {
 
 nav li.conteudosseta::before {
     transform: translateY(11px) rotate(90deg);
-}
-
-nav li.conteudos.aberto::before {
-    transform: rotate(90deg);
+    transition-delay: 1s;
 }
 
 nav a.menu {
